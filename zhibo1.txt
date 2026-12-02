@@ -1066,6 +1066,9 @@ CCTV17,http://115.171.216.171:4000/rtp/225.1.8.17:8144$北京电信
 凤凰资讯,http://171.213.237.106:8188/udp/239.94.2.49:5140$四川电信
 凤凰资讯,http://171.213.237.106:8188/udp/239.94.2.50:5140$四川电信
 
+凤凰中文,http://31.43.191.125:8080/restream/restream/34629
+凤凰资讯,http://31.43.191.125:8080/restream/restream/34641
+
 凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
