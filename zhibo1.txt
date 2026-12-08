@@ -1060,7 +1060,7 @@ CCTV17,http://115.171.216.171:4000/rtp/225.1.8.17:8144$北京电信
 
 
 
-港澳频道,#genre#
+港澳频道台,#genre#
 凤凰中文,http://171.213.240.174:8188/udp/239.94.2.51:5140$四川电信
 凤凰中文,http://171.213.240.174:8188/udp/239.94.2.52:5140$四川电信
 凤凰资讯,http://171.213.240.174:8188/udp/239.94.2.49:5140$四川电信
@@ -1073,38 +1073,6 @@ CCTV17,http://115.171.216.171:4000/rtp/225.1.8.17:8144$北京电信
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 
-凤凰中文,http://rihou.cc:555/tv/[Pd]凤凰中文
-凤凰资讯,http://rihou.cc:555/tv/[Pd]凤凰资讯
-凤凰香港,http://rihou.cc:555/tv/[Pd]凤凰香港
-有线新闻,http://rihou.cc:555/tv/[Pd]有线新闻
-有线综合,http://rihou.cc:555/tv/[Pd]有线综合
-有线亚剧,http://rihou.cc:555/tv/[Pd]有线亚剧
-无线新闻,http://rihou.cc:555/tv/[Pd]无线新闻
-无线翡翠,http://rihou.cc:555/tv/[Pd]无线翡翠
-无线翡翠,http://rihou.cc:555/tv/[Pd]无线翡4K
-无线华丽,http://rihou.cc:555/tv/[Pd]无线华丽
-无线明珠,http://rihou.cc:555/tv/[Pd]无线明珠
-无线星河,http://rihou.cc:555/tv/[Pd]无线星河
-无线功夫,http://rihou.cc:555/tv/[Pd]无线功夫
-澳视澳门,http://rihou.cc:555/tv/[Pd]澳视澳门
-澳视卫星,http://rihou.cc:555/tv/[Pd]澳视卫星
-澳门体育,http://rihou.cc:555/tv/[Pd]澳门体育
-澳门综艺,http://rihou.cc:555/tv/[Pd]澳门综艺
-澳门莲花,http://rihou.cc:555/tv/[Pd]澳门莲花
-央视综合,http://rihou.cc:555/tv/[Pd]央视综合
-重温经典,http://rihou.cc:555/tv/[Pd]重温经典
-龙华电影,http://rihou.cc:555/tv/[Pd]龙华电影
-龙华经典,http://rihou.cc:555/tv/[Pd]龙华经典
-龙华偶像,http://rihou.cc:555/tv/[Pd]龙华偶像
-龙华日韩,http://rihou.cc:555/tv/[Pd]龙华日韩
-龙华戏剧,http://rihou.cc:555/tv/[Pd]龙华戏剧
-CHU综合,http://rihou.cc:555/tv/[Pd]CHU综合
-CH5综合,http://rihou.cc:555/tv/[Pd]CH5综合
-CH8综合,http://rihou.cc:555/tv/[Pd]CH8综合
-八度空间,http://rihou.cc:555/tv/[Pd]八度空间
-Plus综合,http://rihou.cc:555/tv/[Pd]Plus综合
-
-台湾,#genre#
 中旺电视,http://38.64.72.148/hls/modn/list/4010/playlist.m3u8
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
@@ -1140,6 +1108,36 @@ TVBS新闻台,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 汉天卫视,http://38.64.72.148/hls/modn/list/4025/playlist.m3u8
 海峡卫视,http://38.64.72.148/hls/modn/list/4009/playlist.m3u8
 
+凤凰中文,http://rihou.cc:555/tv/[Pd]凤凰中文
+凤凰资讯,http://rihou.cc:555/tv/[Pd]凤凰资讯
+凤凰香港,http://rihou.cc:555/tv/[Pd]凤凰香港
+有线新闻,http://rihou.cc:555/tv/[Pd]有线新闻
+有线综合,http://rihou.cc:555/tv/[Pd]有线综合
+有线亚剧,http://rihou.cc:555/tv/[Pd]有线亚剧
+无线新闻,http://rihou.cc:555/tv/[Pd]无线新闻
+无线翡翠,http://rihou.cc:555/tv/[Pd]无线翡翠
+无线翡翠,http://rihou.cc:555/tv/[Pd]无线翡4K
+无线华丽,http://rihou.cc:555/tv/[Pd]无线华丽
+无线明珠,http://rihou.cc:555/tv/[Pd]无线明珠
+无线星河,http://rihou.cc:555/tv/[Pd]无线星河
+无线功夫,http://rihou.cc:555/tv/[Pd]无线功夫
+澳视澳门,http://rihou.cc:555/tv/[Pd]澳视澳门
+澳视卫星,http://rihou.cc:555/tv/[Pd]澳视卫星
+澳门体育,http://rihou.cc:555/tv/[Pd]澳门体育
+澳门综艺,http://rihou.cc:555/tv/[Pd]澳门综艺
+澳门莲花,http://rihou.cc:555/tv/[Pd]澳门莲花
+央视综合,http://rihou.cc:555/tv/[Pd]央视综合
+重温经典,http://rihou.cc:555/tv/[Pd]重温经典
+龙华电影,http://rihou.cc:555/tv/[Pd]龙华电影
+龙华经典,http://rihou.cc:555/tv/[Pd]龙华经典
+龙华偶像,http://rihou.cc:555/tv/[Pd]龙华偶像
+龙华日韩,http://rihou.cc:555/tv/[Pd]龙华日韩
+龙华戏剧,http://rihou.cc:555/tv/[Pd]龙华戏剧
+CHU综合,http://rihou.cc:555/tv/[Pd]CHU综合
+CH5综合,http://rihou.cc:555/tv/[Pd]CH5综合
+CH8综合,http://rihou.cc:555/tv/[Pd]CH8综合
+八度空间,http://rihou.cc:555/tv/[Pd]八度空间
+Plus综合,http://rihou.cc:555/tv/[Pd]Plus综合
 
 
 斗鱼电影,#genre#
